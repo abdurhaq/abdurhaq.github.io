@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2997ff"/>
-      <stop offset=".55" stop-color="#a970ff"/>
-      <stop offset="1" stop-color="#ff6482"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <text x="32" y="42" text-anchor="middle" font-family="-apple-system, Segoe UI, Inter, Arial, sans-serif" font-size="27" font-weight="700" fill="#fff">AR</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#20221e"/><path d="M10 43c0-7 6-10 14-10h2v-1c0-4-6-4-11-1l-3-6c9-6 23-5 23 7v17h-8l-1-3c-6 7-16 5-16-3zm16-5c-5 0-8 1-8 4 0 4 8 3 8-4zm12-14h8l1 4c2-4 5-5 9-4v8c-6-1-9 2-9 8v9h-9z" fill="#f8f7f2"/><circle cx="55" cy="45" r="4.5" fill="#ef4b20"/></svg>
